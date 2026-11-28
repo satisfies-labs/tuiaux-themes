@@ -28,6 +28,7 @@ named like a theme of this repo replaces it.
 | `dracula` | Dracula | dark | satisfies-labs | [Dracula](https://github.com/dracula/dracula-theme) |
 | `gruvbox-dark` | Gruvbox Dark | dark | satisfies-labs | [gruvbox](https://github.com/morhetz/gruvbox) by morhetz |
 | `kanagawa` | Kanagawa | dark | satisfies-labs | [kanagawa.nvim](https://github.com/rebelot/kanagawa.nvim) by rebelot |
+| `night-shift` | Night Shift | dark | estxbxn | — |
 | `nord` | Nord | dark | satisfies-labs | [Nord](https://github.com/nordtheme/nord) by Arctic Ice Studio |
 | `rose-pine` | Rosé Pine | dark | satisfies-labs | [Rosé Pine](https://github.com/rose-pine/rose-pine-theme) |
 | `tokyo-night` | Tokyo Night | dark | satisfies-labs | [tokyonight.nvim](https://github.com/folke/tokyonight.nvim) by folke |

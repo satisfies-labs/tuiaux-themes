@@ -1,0 +1,16 @@
+name = "Night Shift"
+author = "estxbxn"
+variant = "dark"
+
+[colors]
+bg = "#0b1220"
+surface = "#111a2c"
+selection = "#1a2740"
+line = "#26344f"
+text = "#dbe7f5"
+muted = "#8fa3bf"
+accent = "#4fd6e8"
+success = "#5fdc9a"
+running = "#f2c66d"
+failure = "#ff7a85"
+idle = "#7d8fa8"
