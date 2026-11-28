@@ -1,0 +1,16 @@
+name = "Tokyo Night"
+author = "satisfies-labs"
+variant = "dark"
+
+[colors]
+bg = "#1a1b26"
+surface = "#16161e"
+selection = "#292e42"
+line = "#3b4261"
+text = "#c0caf5"
+muted = "#737aa2"
+accent = "#7aa2f7"
+success = "#9ece6a"
+running = "#e0af68"
+failure = "#f7768e"
+idle = "#565f89"

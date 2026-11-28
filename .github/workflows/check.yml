@@ -1,0 +1,31 @@
+name: check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: themes-repo
+      # The validator lives in tuiaux, so a theme passes here exactly when tuiaux can load it.
+      # Switch `ref` to main after tuiaux's first release with the themes script.
+      - uses: actions/checkout@v4
+        with:
+          repository: satisfies-labs/tuiaux
+          ref: develop
+          path: tuiaux
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version-file: tuiaux/.bun-version
+      - run: bun install --frozen-lockfile
+        working-directory: tuiaux
+      - run: bun run themes check ../themes-repo/themes
+        working-directory: tuiaux

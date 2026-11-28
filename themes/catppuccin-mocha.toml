@@ -1,0 +1,16 @@
+name = "Catppuccin Mocha"
+author = "satisfies-labs"
+variant = "dark"
+
+[colors]
+bg = "#1e1e2e"
+surface = "#181825"
+selection = "#313244"
+line = "#45475a"
+text = "#cdd6f4"
+muted = "#9399b2"
+accent = "#89b4fa"
+success = "#a6e3a1"
+running = "#f9e2af"
+failure = "#f38ba8"
+idle = "#6c7086"

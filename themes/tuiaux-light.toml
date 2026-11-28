@@ -1,0 +1,16 @@
+name = "tuiaux Light"
+author = "satisfies-labs"
+variant = "light"
+
+[colors]
+bg = "#F5F5F0"
+surface = "#EBEBE4"
+selection = "#DCDCD4"
+line = "#C9C9C0"
+text = "#0E1116"
+muted = "#5B6472"
+accent = "#10B981"
+success = "#10B981"
+running = "#D97706"
+failure = "#DC2626"
+idle = "#64748B"

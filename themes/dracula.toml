@@ -1,0 +1,16 @@
+name = "Dracula"
+author = "satisfies-labs"
+variant = "dark"
+
+[colors]
+bg = "#282a36"
+surface = "#21222c"
+selection = "#44475a"
+line = "#44475a"
+text = "#f8f8f2"
+muted = "#bfc3d9"
+accent = "#bd93f9"
+success = "#50fa7b"
+running = "#f1fa8c"
+failure = "#ff5555"
+idle = "#6272a4"

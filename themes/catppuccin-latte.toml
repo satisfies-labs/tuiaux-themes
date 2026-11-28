@@ -1,0 +1,16 @@
+name = "Catppuccin Latte"
+author = "satisfies-labs"
+variant = "light"
+
+[colors]
+bg = "#eff1f5"
+surface = "#e6e9ef"
+selection = "#ccd0da"
+line = "#bcc0cc"
+text = "#4c4f69"
+muted = "#6c6f85"
+accent = "#1e66f5"
+success = "#40a02b"
+running = "#df8e1d"
+failure = "#d20f39"
+idle = "#9ca0b0"
