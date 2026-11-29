@@ -12,12 +12,12 @@ jobs:
   check:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           path: themes-repo
       # The validator lives in tuiaux, so a theme passes here exactly when tuiaux can load it.
       # Switch `ref` to main after tuiaux's first release with the themes script.
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           repository: satisfies-labs/tuiaux
           ref: develop
